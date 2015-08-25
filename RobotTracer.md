@@ -1,6 +1,3 @@
-require_relative '../lib/rrobots'
-
-
 class Tracer
   include Robot
 
