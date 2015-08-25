@@ -1,6 +1,4 @@
 ```ruby
-require_relative '../lib/rrobots'
-
 class NervousDuck
    include Robot
 
