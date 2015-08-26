@@ -9,8 +9,8 @@ class KillerDuck
       accelerate 1
       return
     end
-    if y < battlefield_height - size
-      if heading != 270
+    if y > size
+      if heading != 90
         turn(1)
       end
       accelerate 1
@@ -32,7 +32,7 @@ class KillerDuck
     turn_gun my_turn_degrees
     if gun_heading > 0 && gun_heading < 90
       say "BANG!"
-      fire(1)
+      fire(3)
     end
   end
 end
