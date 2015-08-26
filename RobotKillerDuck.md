@@ -9,8 +9,8 @@ class KillerDuck
       accelerate 1
       return
     end
-    if y > size
-      if heading != 90
+    if y < battlefield_height - size
+      if heading != 270
         turn(1)
       end
       accelerate 1
